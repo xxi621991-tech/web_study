@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>张三的个人小店</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="CSS.css">
+    </style>
+</head>
+<body>
+    <!-- <script src="js.js"></script> -->
+    <!-- 头部 -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-store"></i>
+                <h1>邢填希的个人小店</h1>
+            </div>
+            <div class="user-controls">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="搜索商品...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <button class="cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>购物车</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="login-btn" id="loginBtn">
+                    <i class="fas fa-user"></i>
+                    <span id="loginText">登录/注册</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- 导航 -->
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#all" class="active">全部商品</a></li>
+                <li><a href="#personal">个人闲置</a></li>
+                <li><a href="#campus">校内商品</a></li>
+                <li><a href="#external">校外电商</a></li>
+                <li><a href="#feedback">用户反馈</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- 主要内容 -->
+    <main class="container">
+        <!-- 商品展示区域 -->
+        <section id="all">
+            <h2 class="section-title">商品 <span>共 <span id="totalProducts">0</span> 件商品</span></h2>
+            <div class="products-grid" id="productsContainer">
+            </div>
+        </section>
+        
+        <!-- 反馈区域 -->
+        <section id="feedback">
+            <h2 class="section-title">用户反馈</h2>
+            <div class="feedback-section">
+                <p>欢迎提出宝贵意见和建议，帮助我们改进服务！</p>
+                <form id="feedbackForm">
+                    <div class="form-group">
+                        <label for="feedbackEmail">电子邮箱</label>
+                        <input type="email" id="feedbackEmail" placeholder="请输入您的邮箱" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="feedbackMessage">反馈内容</label>
+                        <textarea id="feedbackMessage" rows="5" placeholder="请输入您的反馈或建议..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">提交反馈</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    
+    <!-- 购物车侧边栏 -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>我的购物车</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- 购物车商品将动态加载 -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>总计:</span>
+                <span id="cartTotal">¥0.00</span>
+            </div>
+            <button class="checkout-btn disabled" id="checkoutBtn">前往结算</button>
+        </div>
+    </div>
+    
+    <!-- 登录/注册模态框 -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">用户登录</h3>
+                <button class="close-modal" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="username">用户名</label>
+                        <input type="text" id="username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">密码</label>
+                        <input type="password" id="password" required>
+                    </div>
+                    <div class="form-buttons">
+                        <button type="submit" class="btn btn-primary">登录</button>
+                        <button type="button" class="btn btn-secondary" id="switchToRegister">注册账号</button>
+                    </div>
+                </form>
+                
+                <form id="registerForm" style="display: none;">
+                    <div class="form-group">
+                        <label for="regUsername">用户名</label>
+                        <input type="text" id="regUsername" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regPassword">密码</label>
+                        <input type="password" id="regPassword" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">确认密码</label>
+                        <input type="password" id="confirmPassword" required>
+                    </div>
+                    <div class="form-buttons">
+                        <button type="submit" class="btn btn-primary">注册</button>
+                        <button type="button" class="btn btn-secondary" id="switchToLogin">返回登录</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>关于小店</h4>
+                    <p>张三的个人小店，专注于提供优质的个人闲置物品、校内商品和校外电商商品，致力于为同学们提供便捷的购物体验。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#personal">个人闲置转卖</a></li>
+                        <li><a href="#campus">校内商店商品</a></li>
+                        <li><a href="#external">校外电商商品</a></li>
+                        <li><a href="#feedback">用户反馈</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系我们</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> zhangsan@example.com</li>
+                        <li><i class="fas fa-phone"></i> 138-XXXX-XXXX</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 某某大学学生宿舍区</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 张三的个人小店. 保留所有权利. 学号: 20230001</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- 消息提示容器 -->
+    <div id="messageContainer"></div>
+
+    <!-- 引入 JavaScript 文件 -->
+    <script src="js.js"></script>
+    
+</body>
+</html>

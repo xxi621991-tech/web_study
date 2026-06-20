@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页</title>
+    <style>
+        .nav{
+            display: flex;
+            list-style: none;
+        }
+        li{
+            width: 100px;
+            height: 50px;
+            line-height: 50px;
+            text-align: center;
+            margin: 0 10px;
+            background-color:rebeccapurple;
+            font-size: 18px;
+            color:#fff
+        }
+        .page{
+            width: 400px;
+            height: 300px;
+            border: 1px solid red;
+        }
+    </style>
+</head>
+<body>
+    <ul class="nav">
+        <li class="first">首页</li>
+        <li class="second">第一页</li>
+        <li class="three">第二页</li>
+    </ul>
+    <!-- 使用display属性 -->
+    <div id="page01" class=" page" style="display:block"> 
+        <h1>首页</h1>
+    </div>
+    <div id="page02" class=" page" style="display:none">
+        <h1>第一页</h1>
+    </div>
+    <div id="page03" class=" page" style="display:none">
+        <h1>第二页</h1>
+    </div>
+
+    <!-- 1.获取三个要切换的盒子
+    2.获取导航栏按钮
+    3.给按钮注册点击事件
+    4.点击按钮，让对应的盒子显示，其他盒子隐藏 -->
+
+    <script>
+        //使用排他思想
+        //获取导航栏按钮
+        let lis = document.querySelectorAll('li')
+        //获取三个要切换的盒子
+        let page01 = document.getElementById('page01')
+        let page02 = document.getElementById('page02')
+        let page03 = document.getElementById('page03')
+        //点击导航栏，改变Iframe的src属性，实现页面切换
+        for (let i = 0; i < lis.length; i++) {
+            //绑定点击事件
+            lis[i].onclick = function(event){
+                if(event.target.classList.contains('first')){
+                    changPage()
+                    page01.style.display = 'block'
+                }else if(event.target.classList.contains('second')){
+                    changPage()
+                    page02.style.display = 'block'
+                }else{
+                    changPage()
+                    page03.style.display = 'block'
+                }
+            }
+            
+        }
+        //封装一个排他思想的函数
+        function changPage(){
+            //获取所有page
+            //forEach 方法通常用于遍历数组，对数组中的每个元素执行回调函数。
+            //它不会改变原始数组，但回调函数可以进行修改。
+            //forEach 方法无法直接中断，只能通过抛出异常来停止。
+            document.querySelectorAll('.page').forEach(el=>{
+                el.style.display = 'none'
+            })
+        }
+    </script>
+</body>
+</html>

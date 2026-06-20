@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 150px;
+            font-size: large;
+            font-weight: bold;
+            background-color:#0ff;
+            align-content: center;
+        }
+        .div1{
+            background-color: #f00;
+        }
+
+    </style>
+</head>
+<body>
+    <div>Hello world!</div>
+    <div>Hello</div>
+    <div class="div1">world!</div>
+
+    <div id = "text">恭喜</div>
+
+    <div class="t">vpn1</div>
+    <div class="t">vpn2</div>
+
+
+    <script>
+        // 获取元素的几种方式
+        var divs = document.getElementsByTagName("div");//通过标签名获取元素
+        console.log(divs[1].innerHTML);
+        divs[1].innerHTML = "hello world!";//innerHTML用于读取元素内容,然后可以对其进行修改
+        console.log(divs[1].innerHTML);
+
+        var divs1 = document.getElementsByClassName("div1");//通过类名获取元素
+        console.log(divs1[0].innerHTML);
+
+        var div2 = document.getElementById("text");//通过id获取元素  //其中element是一个对象,elements是一个集合
+
+        // 新版本
+        var t1 = document.querySelector(".t");//通过css选择器获取其中一个元素
+        console.log(t1);
+
+        var t2 = document.querySelectorAll(".t")[0];//通过css选择器获取元素
+        console.log(t2);
+
+    </script>
+</body>
+</html>

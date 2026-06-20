@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box1{
+            width: 400px;
+            height: 400px;
+            background-color: red;
+            background-position: center;/* 位置 left right center top bottom 左右中上下 可随意搭配  xpx ypx  x% y%*/
+        }
+        .box2{
+            width: 1200px;
+            height: 1600px;
+            background-image: url(background1.jpg);
+            /* background-repeat: no-repeat; 设置不平铺*/
+            background-repeat:repeat-x;/*只水平平铺 */
+            background-repeat:repeat-y;/*只垂直平铺 */
+        }
+        .box3{
+            width: 1400px;
+            height: 1400px;
+            background-image: url(background2.jpg);
+            background-repeat: no-repeat;
+            background-color:#00ff00;  
+            /* background-size: 1000px 100px; */
+            /*background-size:cover;/*背景图片等比例缩放，覆盖整个容器，多余的看不见*/
+            background-size:contain;/*背景图片等比例缩放，完整显示在容器内，可能留白*/
+        }
+
+    </style>
+    </style>
+</head>
+<body>
+    <div class="box1"></div>
+    <div class="box2"></div>
+    <div class="box3"></div>
+</body>
+</html>

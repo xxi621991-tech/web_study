@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .conation{
+            background-color: black;
+            overflow: hidden;
+            clear: both;
+        }
+        .box1{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            margin: 10px;
+            float: left;
+        }
+        .box2{
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            background-color: blue;
+            float: left;
+        }
+        .box3{
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            background-color: green;
+            float: left;
+        }
+        .box4{
+            width: 100px;
+            height: 100px;
+            background-color: purple;
+            clear: both;
+        }
+    </style>
+</head>
+<!-- 消除浮动方法：
+1、其他子元素clear: both;
+2、大盒子，父元素overflow: hidden;
+3、父元素添加一个空的div，设置clear: both; -->
+<body>
+    <div class="conation">
+        <div class="box1"></div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+    </div>
+    <div class="box4"></div>
+
+</body>
+</html>

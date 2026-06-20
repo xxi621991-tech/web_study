@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- 用于确定大盒子里面各小盒子的摆放位置 -->
+<!-- 弹性容器通过设置display属性的值为flex将其定义为弹性容器 -->
+<!-- 默认弹性盒里内容横向摆放 -->
+<style>
+    .container{
+        width: 500px;
+        height: 500px;
+        display: flex;
+        background-color: #555;
+        flex-direction: row;/*小盒子的摆放位置 row-reverse(右对齐，默认) column(纵向)*/
+        justify-content: center;/*垂直靠中间主轴线摆放*/
+        align-items: center;/*水平靠中间主轴线摆放*/
+    }
+    /* flex-grow/flex 根据弹性盒子设置的扩展因子作为比率来分配剩余空间     权重 */
+    .box1{
+        width: 100px;
+        height: 100px;
+        background-color: #f00;
+        flex:3;/*宽度不再生效 */
+    }
+    .box2{
+        width: 100px;
+        height: 100px;
+        background-color: #0f0;
+        flex: 2;
+    }
+    .box3{
+        width: 100px;
+        height: 100px;
+        background-color: #00f;
+        flex: 1;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="box1"></div>
+        <div class="box2"></div>
+        <div class="box3"></div>
+
+    </div>
+</body>
+</html>

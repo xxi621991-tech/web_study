@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var arr = ["you","ling","yyds"];
+        for(var i = 0;i < arr.length;i++)
+        {
+            console.log(arr[i]);
+        }
+        var f = Array.isArray(arr);
+        console.log(f);
+
+        console.log("***********************************************")
+
+        var array = [0,"1",123,321,114514];
+        array.push("4");
+        array.pop();
+        
+        console.log(array.shift());
+
+        console.log("***********************************************")
+
+        // array.unshift("10086");//第一个位置添加元素
+        console.log(array.unshift("10086"));//返回数组长度
+        
+        console.log([null,undefined].join("|"))
+
+        for(var i = 0;i < array.length;i++)
+        {
+            console.log(array[i]);
+        }
+
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 400px;
+            height: 400px;
+            background-color: purple;
+            margin: 300px auto;
+            animation: myfirstaction 5s linear 0s 3 ;
+        }
+        /* 鼠标放到这个元素可以触发某一效果 */
+        div:hover{
+            background-color: orange;
+            animation-play-state: paused; /* 动画暂停 */
+        }
+        @keyframes myfirstaction {
+            /* 可以写入css的所有属性 */
+            0%{
+                opacity: 0;/*透明度*/
+                background-color: #f00;
+            }
+            25%{
+                opacity: 0.2;/*透明度*/
+                background-color: #0f0;
+            }
+            50%{
+                opacity: 0.4;/*透明度*/
+                background-color: #00f;
+            }
+            75%{
+                opacity: 0.6;/*透明度*/
+                background-color: #ff0;
+            }
+            100%{
+                opacity: 1;/*透明度*/
+                background-color: #0ff;
+            }
+        }
+        
+    </style>
+</head>
+<!-- @keyframes 创建动画 用百分比来规定变化发生时间 
+    animation 执行动画
+    animation-name 动画名称
+    animation-duration 动画持续时间
+    animation-timing-function 动画时间函数(linear为匀速)
+    animation-delay 动画延迟时间
+    animation-iteration-count 动画执行次数
+    animation-direction 动画执行方向
+    animation-play-state 动画执行状态
+    animation-fill-mode 动画执行完毕后的状态
+    animation: name duration timing-function delay iteration-count direction play-state fill-mode;
+-->
+<body>
+    <div></div>
+</body>
+</html>

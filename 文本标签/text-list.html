@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>列表标签</title>
+</head>
+<body>
+    <h3>有序列表</h3>
+    <p>type属性：A,a,I,i,1</p>
+    <ol type="A">
+        <li>苹果</li>
+        <li>
+            瓜瓜
+            <ol>
+                <li>
+                温泉瓜
+                </li>
+            </ol>
+        </li>
+        <li>香蕉</li>
+    </ol>
+    <h3>无序列表</h3>
+    <h4>1.列表</h4>
+    <p>type属性：disc,circle,square</p>
+    <ul type="disc">
+        <li>苹果</li>
+        <li>香蕉</li>
+        <li>西瓜</li>
+    </ul>
+    <h4>2.导航</h4>
+    <h3>列表表格</h3>
+    <p>table表示表格类型 tr表示行 td表示列</p>
+    <p>属性:border表示边框,width,height</p>
+    <table>
+        <tr>
+            <td>数学</td>
+            <td>语文</td>
+            <td>英语</td>
+        </tr>
+        <tr>
+            <td>地理</td>
+            <td>生物</td>
+            <td>化学</td>
+        </tr>
+        <tr>
+            <td>政治</td>
+            <td>物理</td>
+            <td>历史</td>
+        </tr>
+    </table>
+    <br>
+    <br>
+    <table border="1" weight = 200px height = 200px cellspacing = "0">
+        <tr> 
+            <td>数学</td>
+            <td>语文</td>               
+            <td>英语</td>
+        </tr>
+        <tr>
+            <td>地理</td>
+            <td>生物</td>
+            <td>化学</td>
+        </tr>
+        <tr>
+            <td>政治</td>
+            <td>物理</td>
+            <td>历史</td>
+        </tr>
+    </table>
+    
+    <h3>表格合并</h3>
+    <p>属性：rowspan表示垂直合并 colspan表示水平合并</p>
+    <table border="1" width = "300px" height = "300px">
+        <tr>
+            <td colspan="2">1</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>5</td>
+            <td rowspan="2">6</td>
+
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>8</td>
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>导航</div>
+    <div class="container"></div>
+    <script>
+        //创建元素
+        var text1 = document.createElement("p");    //创建元素
+        var text2 = document.createTextNode("我是文本");    //创建文本节点
+        //appendChild();    //将文本节点添加到容器中
+        text1.appendChild(text2);
+        console.log(text1);
+        
+        var class1 = document.createAttribute("class");    //创建属性节点
+        class1.value = "root";    //设置属性值
+        text1.setAttributeNode(class1);    //将属性节点添加到元素中
+        console.log(class1);
+
+        var container = document.querySelector(".container");
+        container.appendChild(text1);    //将元素添加到容器中
+        console.log(container);
+    </script>
+</body>
+</html>

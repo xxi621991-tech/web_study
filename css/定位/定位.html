@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            width: 100px;
+            height: 100px;
+        }
+        .contain{
+            width: 500px;
+            height: 500px;
+            background-color: black;
+            clear:both;
+        }
+        .box1{
+            background-color: red;
+            position:relative;
+            top: 30px;
+            left:50px;
+        }
+        .box2{
+            background-color: blue;
+            position:absolute;
+            top:50PX;
+            left:100px;
+        }
+        .box3{
+            background-color: green;
+            position:fixed;
+            right:100px;
+            bottom:200px;
+        }
+        .box4{
+            background-color: yellow;
+            position: relative;
+            top:250px;
+            left:100px;
+        }
+    </style>
+</head>
+<body>
+    <!-- position规定了元素的定位类型
+    relative 相对定位
+    absolute 绝对定位  类似于浮动，直接覆盖，每建立一个就多一层
+    fixed 固定定位 会随着页面滚动而固定在某一位置
+    其中,absolute和fiexd定位会脱离文档流
+    方向属性:top,bottom,left,right 上下左右 
+    相对定位和绝对定位是相对于父级元素位置调整，没有父级则向上级逐步寻找-->
+    <div class="box1"></div>
+    <div class="box2"></div>
+    <div class="box3"></div>
+    <div class="contain">
+        <div class="box4"></div>
+    </div>
+</body>
+</html>

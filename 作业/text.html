@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+
+            border: 1px solid black;
+            text-align: center;
+        }
+        tr,td{
+            height: 30px;
+            border: 1px solid black;
+            padding: 4px;
+        }
+        td.title{
+            background-color: yellow;
+            font-size: large;
+            font-weight: bold;
+        }
+        td.left{
+            text-align: left;
+        }
+        #text1{
+            width: 80%;
+        }
+
+    </style>
+</head> 
+<body>
+    <table>
+        <tr>
+            <td class= "title" colspan="4" >
+                <a href = "https://www.taobao.com/">产品订购
+            </td> 
+        </tr>
+        <tr>
+            <td >姓&emsp;&emsp;名</td>
+            <td class="left"><input type="text"></td>
+            <td>联系电话</td>
+            <td class="left"><input type="text"></td>
+        </tr>
+        <tr>
+            <td>产品名称</td>
+            <td colspan="4" class="left"><input type="text" id="text1"></td>
+        </tr>
+        <tr>
+            <td>付款方式</td>
+            <td colspan="4" class="left">
+                <input type="radio" name="pay" value="2" checked>微信
+                <input type="radio" name="pay" value="1">支付宝
+                <input type="radio" name="pay" value="3">货到付款
+            </td>
+        </tr>
+        <tr>
+            <td>关注产品</td>
+            <td colspan="4" class="left">
+                <input type="checkbox" name="product" value="1">家具
+                <input type="checkbox" name="product" value="2" checked>家电
+                <input type="checkbox" name="product" value="3" checked>服装
+                <input type="checkbox" name="product" value="3">化妆品
+            </td>
+        </tr>
+        <tr>
+            <td>地&emsp;&emsp;址</td>
+            <td colspan="4" class="left">
+                <select>   
+                    <option>广东</option>
+                    <option>黑龙江</option>
+                    <option>北京</option>
+                    <option>辽宁</option>
+                    <option>江苏</option>
+                    <option>浙江</option>
+                </select>
+                <select>
+                    <option>广州</option>
+                    <option>深圳</option>
+                    <option>东莞</option>
+                    <option>珠海</option>
+                    <option>佛山</option>
+                    <option>惠州</option>
+                </select>
+                <input type="text">  
+        </td>
+        </tr>
+        <tr>
+            <td>备&emsp;&emsp;注</td>
+            <td colspan="4" class="left"><textarea cols="50" rows="7" placeholder="请将需要补充的信息填在此处"></textarea></td>
+        </tr>
+        <tr>
+            <td colspan="4">
+                <input type="button" value="提交">
+                &emsp;
+                <input type="reset" value="重置">
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

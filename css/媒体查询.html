@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- width=device-width 宽度等于当前设备的宽度
+    initial-scale=1.0 初始缩放比例（默认为1）
+    maximum-scale=1.0 允许用户最大缩放比例（默认为1)
+    user-scalable=no 用户是否可以手动缩放（默认为no）
+    -->
+    <title>Document</title>
+    <style>
+        div{
+            width: 400px;
+            height: 400px;
+            background-color: red;
+        }
+        @media screen and (max-width: 768px) {
+            .box1{
+                background-color: blue;
+            }
+        }
+        @media screen and (min-width: 768px) and (max-width: 992px){
+            .box1{
+                background-color: green;
+            }
+        }
+        @media screen and (min-width: 992px) and (max-width: 1200px){
+            .box1{
+                background-color: yellow;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 媒体查询能够让我们根据不同的设备特性来设置不同的样式，比如屏幕宽度、分辨率等。 -->
+    <div class="box1"></div>
+</body>
+</html>
